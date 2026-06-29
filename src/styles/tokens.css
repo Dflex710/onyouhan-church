@@ -1,0 +1,4 @@
+.container-1280 {
+  width: min(100% - 2rem, 1280px);
+  margin-inline: auto;
+}
