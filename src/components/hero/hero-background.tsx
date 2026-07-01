@@ -20,7 +20,7 @@ export function HeroBackground() {
         sizes="100vw"
         className="object-cover object-[50%_28%] md:object-[50%_17%]"
       />
-      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,20,32,0.28)_0%,rgba(10,20,32,0.24)_42%,rgba(10,20,32,0.4)_100%)]" />
+      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,20,32,0.36)_0%,rgba(10,20,32,0.32)_42%,rgba(10,20,32,0.48)_100%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(22,113,199,0.065)_0%,rgba(22,113,199,0.02)_38%,rgba(0,0,0,0.11)_100%)]" />
     </motion.div>
   );
