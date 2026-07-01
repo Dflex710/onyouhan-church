@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import type { Variants } from "framer-motion";
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
@@ -30,39 +31,39 @@ const buttonVariants: Variants = {
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.55, delay: 0.18, ease: "easeOut" },
+    transition: { duration: 0.55, ease: "easeOut" },
   },
 };
 
 export function HeroContent() {
   return (
     <motion.div
-      className="mx-auto max-w-4xl text-white"
+      className="relative mx-auto -mt-7 max-w-4xl text-white"
       variants={containerVariants}
       initial="hidden"
       animate="visible"
     >
       <motion.p
-        className="text-sm font-semibold tracking-[0.32em] text-white/84 sm:text-base"
+        className="text-sm font-semibold tracking-[0.34em] text-white/92"
         variants={textVariants}
       >
-        하나님의 사랑으로
+        기독교대한성결교회
       </motion.p>
 
       <motion.h1
-        className="mt-7 text-[3.6rem] leading-tight font-bold text-white drop-shadow-[0_8px_24px_rgba(0,0,0,0.32)] sm:text-[4.5rem] md:text-[5.4rem] lg:text-[7.2rem]"
+        className="mt-7 text-[3.6rem] leading-tight font-bold tracking-[-0.01em] text-white sm:text-[4.5rem] md:text-[5.4rem] lg:text-[7.2rem]"
         variants={textVariants}
       >
         온유한 교회
       </motion.h1>
 
       <motion.p
-        className="mx-auto mt-10 max-w-2xl text-xl leading-relaxed font-medium text-white/88 sm:text-2xl md:text-3xl"
+        className="mx-auto mt-10 max-w-2xl text-xl leading-[1.85] font-semibold text-white/88 sm:text-2xl md:text-3xl"
         variants={textVariants}
       >
-        모든 세대가 함께 예배하고
+        모든 세대가 함께 예배하며
         <br />
-        함께 믿음 안에서 성장하는 공동체
+        믿음 안에서 함께 성장하는 공동체
       </motion.p>
 
       <motion.div
@@ -70,15 +71,23 @@ export function HeroContent() {
         variants={buttonVariants}
       >
         <motion.div
-          whileHover={{ y: -3 }}
-          transition={{ duration: 0.25, ease: "easeOut" }}
+          className="rounded-full"
+          initial={{ boxShadow: "0 12px 30px rgba(22,113,199,0.34)" }}
+          whileHover={{
+            y: -4,
+            boxShadow: "0 20px 44px rgba(22,113,199,0.46)",
+          }}
+          transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
         >
           <Button
             asChild
             size="lg"
-            className="h-14 rounded-full px-10 text-base shadow-[0_12px_30px_rgba(30,136,229,0.34)]"
+            className="h-16 rounded-full px-11 text-base"
           >
-            <Link href="#worship">예배 안내</Link>
+            <Link href="#worship">
+              예배 안내
+              <ArrowRight size={18} aria-hidden="true" />
+            </Link>
           </Button>
         </motion.div>
       </motion.div>

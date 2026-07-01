@@ -8,7 +8,9 @@ export function WelcomeContent() {
   return (
     <div>
       <Reveal>
-        <p className="text-primary text-sm font-bold">온유한 교회는</p>
+        <p className="text-primary text-sm font-bold tracking-[0.24em]">
+          WELCOME
+        </p>
         <h2 className="mt-3 text-3xl font-bold md:text-4xl">
           한 가족처럼
           <br />

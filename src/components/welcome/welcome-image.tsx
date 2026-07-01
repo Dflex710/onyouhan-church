@@ -14,7 +14,7 @@ export function WelcomeImage() {
     >
       <Image
         src="/images/welcome-community.jpg"
-        alt="온유한 교회의 따뜻한 교제 공간"
+        alt="교회 앞에 모인 온유한 교회 성도들"
         fill
         sizes="(min-width: 768px) 50vw, 100vw"
         className="object-cover"

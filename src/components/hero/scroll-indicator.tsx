@@ -10,7 +10,7 @@ export function ScrollIndicator() {
       className="absolute inset-x-0 bottom-7 z-10 flex justify-center"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
-      transition={{ delay: 1.1, duration: 0.6 }}
+      transition={{ delay: 1.2, duration: 0.6, ease: "easeOut" }}
     >
       <Link
         href="#welcome"

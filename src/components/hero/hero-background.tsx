@@ -13,15 +13,15 @@ export function HeroBackground() {
       aria-hidden="true"
     >
       <Image
-        src="/images/church-hero.jpg"
+        src="/images/hero-exterior.jpg"
         alt=""
         fill
         priority
         sizes="100vw"
-        className="object-cover object-[44%_32%]"
+        className="object-cover object-[50%_28%] md:object-[50%_17%]"
       />
-      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,20,32,0.18)_0%,rgba(10,20,32,0.14)_42%,rgba(10,20,32,0.3)_100%)]" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(30,136,229,0.07)_0%,rgba(30,136,229,0.02)_38%,rgba(0,0,0,0.09)_100%)]" />
+      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,20,32,0.28)_0%,rgba(10,20,32,0.24)_42%,rgba(10,20,32,0.4)_100%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(22,113,199,0.065)_0%,rgba(22,113,199,0.02)_38%,rgba(0,0,0,0.11)_100%)]" />
     </motion.div>
   );
 }

@@ -5,7 +5,7 @@ import { ScrollIndicator } from "@/components/hero/scroll-indicator";
 export function HeroSection() {
   return (
     <section
-      id="about"
+      id="home"
       className="relative isolate flex min-h-screen items-center overflow-hidden"
     >
       <HeroBackground />

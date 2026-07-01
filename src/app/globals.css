@@ -5,7 +5,7 @@
 :root {
   --background: #fafafa;
   --foreground: #222222;
-  --primary: #1e88e5;
+  --primary: #1671c7;
   --primary-foreground: #ffffff;
   --card: #ffffff;
   --card-foreground: #222222;
@@ -13,7 +13,7 @@
   --muted-foreground: #5f6b7a;
   --border: #dfe7ef;
   --input: #dfe7ef;
-  --ring: #1e88e5;
+  --ring: #1671c7;
   --radius: 0.5rem;
 }
 

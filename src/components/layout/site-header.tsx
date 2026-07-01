@@ -78,12 +78,12 @@ export function SiteHeader() {
     <>
       <motion.header
         className={cn(
-          "fixed inset-x-0 top-0 z-50 border-b border-transparent transition-colors duration-300",
+          "fixed inset-x-0 top-0 z-50 transition-[background-color,backdrop-filter,box-shadow] duration-500 ease-out",
           solidHeader
-            ? "border-border/70 bg-white/88 shadow-[0_14px_36px_rgba(30,55,90,0.12)] backdrop-blur-xl"
-            : "backdrop-blur-0 bg-transparent shadow-none",
+            ? "bg-white/88 shadow-[0_14px_36px_rgba(30,55,90,0.12)] backdrop-blur-xl"
+            : "bg-transparent shadow-none backdrop-blur-0",
         )}
-        animate={{ height: scrolled ? 80 : 100 }}
+        animate={{ height: scrolled ? 84 : 108 }}
         transition={{ duration: 0.26, ease: "easeOut" }}
       >
         <div className="container-1280 grid h-full grid-cols-[auto_auto] items-center gap-4 md:grid-cols-[1fr_auto_1fr]">
@@ -94,15 +94,15 @@ export function SiteHeader() {
           >
             <motion.div
               className="relative"
-              style={{ aspectRatio: "125 / 160" }}
-              animate={{ height: scrolled ? 52 : 60 }}
+              style={{ aspectRatio: "353 / 121" }}
+              animate={{ height: scrolled ? 56 : 65 }}
               transition={{ duration: 0.24, ease: "easeOut" }}
             >
               <Image
-                src="/images/logo.png"
-                alt="온유한 교회 로고"
-                width={125}
-                height={160}
+                src="/images/logo-full.png"
+                alt="온유한 교회 기독교대한성결교회"
+                width={353}
+                height={121}
                 priority
                 className={cn(
                   "h-full w-auto object-contain transition-[filter] duration-300",
@@ -110,20 +110,10 @@ export function SiteHeader() {
                 )}
               />
             </motion.div>
-            <motion.span
-              className={cn(
-                "font-bold",
-                solidHeader ? "text-foreground" : "text-white",
-              )}
-              animate={{ fontSize: scrolled ? 19 : 23 }}
-              transition={{ duration: 0.24, ease: "easeOut" }}
-            >
-              온유한 교회
-            </motion.span>
           </Link>
 
           <nav
-            className="hidden items-center gap-14 md:flex"
+            className="hidden items-center gap-16 md:flex"
             aria-label="주요 메뉴"
           >
             {navItems.map((item) => (
@@ -171,7 +161,7 @@ export function SiteHeader() {
           <motion.div
             ref={overlayRef}
             id="mobile-navigation"
-            className="fixed inset-0 z-40 min-h-svh bg-white/96 pt-[100px] backdrop-blur-xl md:hidden"
+            className="fixed inset-0 z-40 min-h-svh bg-white/96 pt-[108px] backdrop-blur-xl md:hidden"
             initial={{ opacity: 0, y: "-100%" }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: "-100%" }}
